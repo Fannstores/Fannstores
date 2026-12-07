@@ -39,3 +39,17 @@ Punya ide? Silakan ngobrol. Kalau mau traktir uang token sama kopi, saya terima 
 [![Facebook](https://img.shields.io/badge/Facebook-4f46e5?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/)
 [![TikTok](https://img.shields.io/badge/TikTok-27272a?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-10b981?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285238906544)
+
+## Statistik GitHub
+
+<p align="center">
+  <img src="assets/github-streak.svg" alt="Streak kontribusi GitHub" width="100%">
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fannstores/Fannstores/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fannstores/Fannstores/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/Fannstores/Fannstores/output/galaga-contribution-graph-dark.svg" alt="Grafik kontribusi Galaga" width="100%" />
+  </picture>
+</p>
